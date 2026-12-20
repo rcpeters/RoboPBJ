@@ -1,5 +1,9 @@
 # RoboPBJ — Multi-Arm Robotics Architecture Study
 
+## Why?
+
+Honestly, this started as bar talk. Someone mentioned they couldn't find an industrial solution for an 8-arm robot—and couldn't spill *why* they needed one. So I invented a tasty reason.
+
 ## Purpose
 
 In **RoboPBJ**, automated sandwich assembly is used as a **phased surrogate scenario**—starting with **Peanut Butter & Jelly (PB&J)** and generalizing to **deli sandwiches, wraps, and grilled items (paninis/melts)**—to model, analyze, and communicate the engineering trade-offs of **complex multi-arm robotic systems** built on **ROS 2**, **Bosch Rexroth `ctrlX CORE` (PLC) + `ctrlX SAFETY`**, and **Gemini Robotics ER 2**.
@@ -49,3 +53,5 @@ All three designs avoid naive concurrent 8-arm shared-workspace control through 
 - [`PROMPT.md`](./PROMPT.md) — Original and refined engineering prompt specifying the full architecture document requirements, PB&J-first phased progression, 4-layer stack (`ROS 2`, `ctrlX CORE` / `ctrlX Data Layer`, `ctrlX SAFETY`, `Gemini Robotics ER 2`), cross-cutting technical pillars, and diagram guidelines.
 - [`ARCHITECTURE_BRIEF.md`](./ARCHITECTURE_BRIEF.md) — Concise, Business Analyst–oriented brief comparing the three architectures across PB&J, deli, wraps, and grilled items, the 4-layer control stack, key trade-offs, and phased deployment recommendations.
 - [`ALTERNATIVES.md`](./ALTERNATIVES.md) — Practical alternatives, upgrades, and complementary tools across ROS 2, Gemini Robotics ER 2, `ctrlX CORE`, and `ctrlX SAFETY` mapped to each architecture and menu capability.
+- [`UNRESOLVED.md`](./UNRESOLVED.md) — Open engineering gaps, industrial-robotics critiques, and graduate-study rigor items (takt/yield math, OEM controllers/cabinets, SafeMotion packing, IP69K/allergen isolation, force control, FMEA, and formal verification).
+- [`INTEGRATORS.md`](./INTEGRATORS.md) — Solution vendors, system integrators, food-automation OEMs, hardware sub-vendors, and delivery models mapped to RoboPBJ's 4-layer stack and three architectures.
